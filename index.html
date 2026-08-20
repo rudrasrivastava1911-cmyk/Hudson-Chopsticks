@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Hudson Chopsticks | Chinese Restaurant in Shahjahanpur</title>
+  <meta name="description" content="Discover Chinese and Asian flavours at Hudson Chopsticks in Shahjahanpur. Explore the menu, view reviews, find the restaurant and order your favourites online.">
+  <meta name="keywords" content="Hudson Chopsticks, Hudson Chopsticks Shahjahanpur, Chinese restaurant Shahjahanpur, Chinese food Shahjahanpur, Asian restaurant Shahjahanpur, Chinese food near Sadar Bazar, Momos in Shahjahanpur, Noodles in Shahjahanpur, Chinese food delivery Shahjahanpur">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Hudson Chopsticks | Chinese & Asian Dining in Shahjahanpur">
+  <meta property="og:description" content="A taste worth coming back for. Sizzling wok noodles, handcrafted momos, and Burmese Khow Suey in Sadar Bazar.">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:image" content="./assets/hero_bg.png">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Feather / Lucide Icon Set SVG Sprite -->
+  <link rel="stylesheet" href="./styles.css">
+  
+  <!-- JSON-LD Structured Data for Local Restaurant -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Hudson Chopsticks",
+    "alternateName": "हडसन चॉपस्टिक",
+    "image": "./assets/hero_bg.png",
+    "servesCuisine": ["Chinese", "Asian", "Thai", "Tibetan"],
+    "priceRange": "₹200–₹400",
+    "telephone": "+919956566194",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "VWP6+V86, Sadar Bazar",
+      "addressLocality": "Shahjahanpur",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "242001",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "11:00",
+      "closes": "23:00"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.1",
+      "reviewCount": "383"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. NAVIGATION BAR
+       ========================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="#home" class="navbar-brand" id="nav-logo">
+        <span class="brand-name">HUDSON CHOPSTICKS</span>
+        <span class="brand-hindi">हडसन चॉपस्टिक • Sadar Bazar</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#experience" class="nav-link">Our Story</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-primary btn-sm trigger-cart" id="navOrderBtn">
+          <span>Order Online</span>
+          <span class="cart-badge" style="display:none; background:var(--color-gold); color:#000; padding:1px 6px; border-radius:10px; font-size:0.75rem; font-weight:700;">0</span>
+        </button>
+
+        <div class="mobile-toggle" id="mobileMenuToggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Navigation -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay">
+    <ul class="mobile-nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#experience">Our Story</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ==========================================================================
+       2. HERO SECTION
+       ========================================================================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-container">
+      <img src="./assets/hero_bg.png" alt="Hudson Chopsticks Chinese Feast" class="hero-bg-img">
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <span class="eyebrow">SHAHJAHANPUR • ASIAN CUISINE</span>
+      <h1 class="hero-title">A Taste Worth Coming Back For.</h1>
+      <p class="hero-subline">Chinese flavours. Wok-fired passion. Unforgettable moments.</p>
+      <p class="hero-description">
+        From sizzling noodles to flavour-packed momos and Asian favourites, discover a dining experience made for every craving.
+      </p>
+
+      <div class="hero-cta-group">
+        <a href="#menu" class="btn btn-gold" id="heroExploreBtn">Explore Menu</a>
+        <button class="btn btn-secondary trigger-cart" id="heroOrderBtn">Order Online</button>
+      </div>
+
+      <div class="hero-metrics-badge">
+        <div class="metric-item">
+          <span class="star">★</span>
+          <span>4.1 / 5</span>
+        </div>
+        <span class="metric-divider"></span>
+        <div class="metric-item">
+          <span>383+ Google Reviews</span>
+        </div>
+        <span class="metric-divider"></span>
+        <div class="metric-item">
+          <span>₹200–₹400 / Person</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#experience" class="scroll-indicator">
+      <span>SCROLL TO EXPLORE</span>
+      <span class="arrow">↓</span>
+    </a>
+  </section>
+
+  <!-- ==========================================================================
+       3. FLOATING QUICK ACTIONS & STICKY MOBILE DOCK
+       ========================================================================== -->
+  <!-- Desktop Floating Action Bar -->
+  <div class="floating-actions-desktop">
+    <a href="tel:+919956566194" class="floating-btn" aria-label="Call Restaurant">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      <span class="tooltip">Call +91 99565 66194</span>
+    </a>
+
+    <a href="https://maps.google.com/?q=VWP6%2BV86+Sadar+Bazar+Shahjahanpur" target="_blank" class="floating-btn" aria-label="Get Directions">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span class="tooltip">Directions to Sadar Bazar</span>
+    </a>
+
+    <button class="floating-btn trigger-cart" aria-label="Open Order Bag">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg>
+      <span class="tooltip">View Order Bag</span>
+    </button>
+  </div>
+
+  <!-- Mobile Sticky Bottom Navigation -->
+  <nav class="mobile-bottom-dock">
+    <a href="tel:+919956566194" class="dock-item">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      <span>Call</span>
+    </a>
+    
+    <a href="https://maps.google.com/?q=VWP6%2BV86+Sadar+Bazar+Shahjahanpur" target="_blank" class="dock-item">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>Directions</span>
+    </a>
+
+    <a href="#menu" class="dock-item">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM4 12h16"/></svg>
+      <span>Menu</span>
+    </a>
+
+    <button class="dock-item trigger-cart highlight">
+      <span class="dock-badge">🛒 Order (<span class="cart-badge">0</span>)</span>
+    </button>
+  </nav>
+
+  <!-- ==========================================================================
+       4. SIGNATURE EXPERIENCE SECTION
+       ========================================================================== -->
+  <section class="section-padding" id="experience">
+    <div class="container">
+      <div style="text-align: center; max-width: 680px; margin: 0 auto;">
+        <span class="eyebrow">THE HUDSON STANDARD</span>
+        <h2 class="section-title">More Than Just Chinese Food.</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          A place where bold flavours meet comforting favourites.
+        </p>
+      </div>
+
+      <div class="experience-grid">
+        <!-- Card 1 -->
+        <div class="exp-card">
+          <div class="exp-card-img-wrapper">
+            <img src="./assets/hero_bg.png" alt="Wok-Fired Cooking" class="exp-card-img" loading="lazy">
+          </div>
+          <div class="exp-card-body">
+            <h3 class="exp-card-title">Wok-Fired</h3>
+            <p class="exp-card-text">
+              Fresh ingredients tossed over high heat for bold wok hei aroma and unmistakable Asian flavor depth.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="exp-card">
+          <div class="exp-card-img-wrapper">
+            <img src="./assets/dish_momos.png" alt="Handcrafted Asian Dim Sums" class="exp-card-img" loading="lazy">
+          </div>
+          <div class="exp-card-body">
+            <h3 class="exp-card-title">Handcrafted</h3>
+            <p class="exp-card-text">
+              From delicate momos to carefully prepared pan-Asian dishes, every plate is crafted to satisfy every craving.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="exp-card">
+          <div class="exp-card-img-wrapper">
+            <img src="./assets/restaurant_interior.png" alt="Made to Share Dining" class="exp-card-img" loading="lazy">
+          </div>
+          <div class="exp-card-body">
+            <h3 class="exp-card-title">Made to Share</h3>
+            <p class="exp-card-text">
+              Generous dishes designed for comforting family meals, friendly gatherings, and casual celebrations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. SIGNATURE DISHES SHOWCASE (CRAVING SHOWCASE)
+       ========================================================================== -->
+  <section class="section-padding" style="background-color: var(--bg-dark-card);">
+    <div class="container">
+      <div class="showcase-header">
+        <div>
+          <span class="eyebrow">MOST-LOVED SELECTIONS</span>
+          <h2 class="section-title" style="margin-bottom: 0;">What Are You Craving?</h2>
+          <p class="section-subtitle">Our most-loved flavours, served fresh.</p>
+        </div>
+
+        <a href="#menu" class="btn btn-secondary btn-sm">View Digital Menu →</a>
+      </div>
+
+      <div class="horizontal-scroll-container">
+        <!-- Dish 1 -->
+        <div class="showcase-card">
+          <div class="showcase-img-box">
+            <img src="./assets/dish_momos.png" alt="Handcrafted Steamed Momos" class="showcase-img" loading="lazy">
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-top">
+              <div style="display:flex; align-items:center; gap:0.4rem;">
+                <span class="diet-badge veg"></span>
+                <span class="showcase-name">Steamed Momos</span>
+              </div>
+              <span class="showcase-price">₹160</span>
+            </div>
+            <p class="showcase-desc">Freshly wrapped dumplings served with fiery chili-garlic chutney.</p>
+            <button class="btn btn-primary btn-sm" onclick="addToCart('m1')">+ Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="showcase-card">
+          <div class="showcase-img-box">
+            <img src="./assets/chilli_chicken.png" alt="Crispy Chilli Paneer" class="showcase-img" loading="lazy">
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-top">
+              <div style="display:flex; align-items:center; gap:0.4rem;">
+                <span class="diet-badge veg"></span>
+                <span class="showcase-name">Chilli Paneer</span>
+              </div>
+              <span class="showcase-price">₹240</span>
+            </div>
+            <p class="showcase-desc">Cottage cheese tossed with bell peppers and green chili soya sauce.</p>
+            <button class="btn btn-primary btn-sm" onclick="addToCart('s1')">+ Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="showcase-card">
+          <div class="showcase-img-box">
+            <img src="./assets/chilli_chicken.png" alt="Flame Tossed Chilli Chicken" class="showcase-img" loading="lazy">
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-top">
+              <div style="display:flex; align-items:center; gap:0.4rem;">
+                <span class="diet-badge non-veg"></span>
+                <span class="showcase-name">Chilli Chicken</span>
+              </div>
+              <span class="showcase-price">₹270</span>
+            </div>
+            <p class="showcase-desc">Crispy chicken bites tossed with fresh green chilies and dark glaze.</p>
+            <button class="btn btn-primary btn-sm" onclick="addToCart('s2')">+ Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Dish 4 -->
+        <div class="showcase-card">
+          <div class="showcase-img-box">
+            <img src="./assets/chilli_chicken.png" alt="Veg Manchurian Dry" class="showcase-img" loading="lazy">
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-top">
+              <div style="display:flex; align-items:center; gap:0.4rem;">
+                <span class="diet-badge veg"></span>
+                <span class="showcase-name">Veg Manchurian</span>
+              </div>
+              <span class="showcase-price">₹210</span>
+            </div>
+            <p class="showcase-desc">Golden vegetable dumplings rolled in aromatic ginger-garlic sauce.</p>
+            <button class="btn btn-primary btn-sm" onclick="addToCart('s3')">+ Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Dish 5 -->
+        <div class="showcase-card">
+          <div class="showcase-img-box">
+            <img src="./assets/dish_hakka_noodles.png" alt="Wok Hakka Noodles" class="showcase-img" loading="lazy">
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-top">
+              <div style="display:flex; align-items:center; gap:0.4rem;">
+                <span class="diet-badge veg"></span>
+                <span class="showcase-name">Hakka Noodles</span>
+              </div>
+              <span class="showcase-price">₹190</span>
+            </div>
+            <p class="showcase-desc">Classic wok-tossed noodles with colorful crunch of fresh veggies.</p>
+            <button class="btn btn-primary btn-sm" onclick="addToCart('n1')">+ Add to Order</button>
+          </div>
+        </div>
+
+        <!-- Dish 6 -->
+        <div class="showcase-card">
+          <div class="showcase-img-box">
+            <img src="./assets/khow_suey.png" alt="Burmese Khow Suey Soup Bowl" class="showcase-img" loading="lazy">
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-top">
+              <div style="display:flex; align-items:center; gap:0.4rem;">
+                <span class="diet-badge veg"></span>
+                <span class="showcase-name">Khow Suey</span>
+              </div>
+              <span class="showcase-price">₹320</span>
+            </div>
+            <p class="showcase-desc">Rich coconut broth noodles with fried garlic, peanuts and lime.</p>
+            <button class="btn btn-primary btn-sm" onclick="addToCart('a1')">+ Add to Order</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. FEATURED DISH SPOTLIGHT (BURMESE KHOW SUEY)
+       ========================================================================== -->
+  <section class="section-padding featured-section">
+    <div class="container">
+      <div class="featured-grid">
+        <div class="featured-img-container">
+          <img src="./assets/khow_suey.png" alt="Burmese Khow Suey Special" class="featured-img" loading="lazy">
+          <span class="featured-badge">Chef's Signature Selection</span>
+        </div>
+
+        <div class="featured-content">
+          <span class="eyebrow">FEATURED DELICACY</span>
+          <h2 class="featured-headline font-serif">BURMESE KHOW SUEY</h2>
+          <p style="font-family: var(--font-serif); font-size: 1.35rem; color: var(--color-gold); font-style: italic;">
+            A Bowl Full of Comfort
+          </p>
+          <p class="featured-text">
+            Rich, aromatic and packed with layers of Asian-inspired flavour, our Khow Suey is the kind of dish that turns a meal into a memory.
+          </p>
+
+          <div style="display: flex; align-items: center; gap: 1.5rem; margin-top: 1rem;">
+            <button class="btn btn-gold" onclick="addToCart('a1')">Try the Special (₹320)</button>
+            <a href="#menu" class="btn btn-secondary">Explore Menu</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. INTERACTIVE DIGITAL MENU SECTION
+       ========================================================================== -->
+  <section class="section-padding" id="menu">
+    <div class="container">
+      <div style="text-align: center; max-width: 700px; margin: 0 auto;">
+        <span class="eyebrow">FRESH FROM THE WOK</span>
+        <h2 class="section-title">Interactive Digital Menu</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          Filter by category, search your cravings, or select dietary options to build your order.
+        </p>
+      </div>
+
+      <div class="menu-controls">
+        <!-- Search & Diet Filters -->
+        <div class="menu-search-filter-bar">
+          <div class="search-box">
+            <svg class="search-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            <input type="text" id="menuSearchInput" class="search-input" placeholder="Search momos, noodles, chilli chicken...">
+          </div>
+
+          <div class="diet-filter-tabs">
+            <button class="diet-btn active" data-diet="all">All Items</button>
+            <button class="diet-btn" data-diet="veg">🟢 Veg</button>
+            <button class="diet-btn" data-diet="non-veg">🔴 Non-Veg</button>
+          </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="category-tabs" id="categoryTabs">
+          <button class="cat-tab active" data-category="All">All Categories</button>
+          <button class="cat-tab" data-category="Momos">Momos</button>
+          <button class="cat-tab" data-category="Starters">Starters</button>
+          <button class="cat-tab" data-category="Soups">Soups</button>
+          <button class="cat-tab" data-category="Noodles">Noodles</button>
+          <button class="cat-tab" data-category="Fried Rice">Fried Rice</button>
+          <button class="cat-tab" data-category="Asian Specials">Asian Specials</button>
+        </div>
+      </div>
+
+      <!-- Menu Grid Container -->
+      <div class="menu-grid" id="menuGridContainer">
+        <!-- Rendered via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       8. FOOD STORY SECTION
+       ========================================================================== -->
+  <section class="section-padding story-section">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-content">
+          <span class="eyebrow">OUR PHILOSOPHY</span>
+          <h2 class="section-title">Flavours That Bring People Together.</h2>
+          <p class="story-paragraph">
+            At Hudson Chopsticks, every meal is about more than what’s on the plate. It’s about bold flavours, good company and the simple joy of discovering something delicious.
+          </p>
+
+          <div class="story-highlights">
+            <div class="highlight-box">
+              <h5>Fresh Ingredients</h5>
+              <p>Hand-picked produce & authentic Asian spices.</p>
+            </div>
+            <div class="highlight-box">
+              <h5>Wok Precision</h5>
+              <p>Authentic high-heat wok tossing technique.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-image-box">
+          <img src="./assets/restaurant_interior.png" alt="Dining Atmosphere at Hudson Chopsticks" class="story-image" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       9. RESTAURANT EXPERIENCE (COME HUNGRY. LEAVE HAPPY.)
+       ========================================================================== -->
+  <section class="section-padding">
+    <div class="container">
+      <div style="text-align: center; max-width: 640px; margin: 0 auto;">
+        <span class="eyebrow">SERVICES & HOSPITALITY</span>
+        <h2 class="section-title">Come Hungry. Leave Happy.</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          Multiple ways to enjoy your favourite Chinese & Asian delicacies.
+        </p>
+      </div>
+
+      <div class="exp-service-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          </div>
+          <h3 class="service-title">Dine In</h3>
+          <p class="service-desc">Comfortable dining space for casual meals, family dinners and dates.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+          </div>
+          <h3 class="service-title">Take Away</h3>
+          <p class="service-desc">Your favourite dishes freshly wok-cooked, securely packed and ready to go.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <h3 class="service-title">Delivery</h3>
+          <p class="service-desc">Fast home delivery direct to your doorstep across Shahjahanpur.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3 class="service-title">Family & Friends</h3>
+          <p class="service-desc">Generous portions made for sharing and creating great memories together.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       10. GALLERY & LIGHTBOX
+       ========================================================================== -->
+  <section class="section-padding" id="gallery" style="background-color: var(--bg-dark-card);">
+    <div class="container">
+      <div style="text-align: center; max-width: 640px; margin: 0 auto;">
+        <span class="eyebrow">VISUAL FEAST</span>
+        <h2 class="section-title">Immersive Food Gallery</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Click any photograph to inspect in full detail.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item tall">
+          <img src="./assets/hero_bg.png" alt="Wok Hei Noodles & Dim Sum Spread" class="gallery-img" loading="lazy">
+          <div class="gallery-overlay">🔍 View Detail</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./assets/dish_momos.png" alt="Steamed Momos Platter" class="gallery-img" loading="lazy">
+          <div class="gallery-overlay">🔍 View Detail</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./assets/khow_suey.png" alt="Burmese Khow Suey Soup" class="gallery-img" loading="lazy">
+          <div class="gallery-overlay">🔍 View Detail</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./assets/chilli_chicken.png" alt="Crispy Chilli Chicken" class="gallery-img" loading="lazy">
+          <div class="gallery-overlay">🔍 View Detail</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./assets/restaurant_interior.png" alt="Hudson Chopsticks Restaurant Dining Ambience" class="gallery-img" loading="lazy">
+          <div class="gallery-overlay">🔍 View Detail</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./assets/dish_fried_rice.png" alt="Smoky Wok Fried Rice" class="gallery-img" loading="lazy">
+          <div class="gallery-overlay">🔍 View Detail</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal">
+    <div class="lightbox-content">
+      <span class="lightbox-close" id="lightboxClose">&times;</span>
+      <img src="" alt="Gallery Preview" id="lightboxImg" class="lightbox-img">
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       11. CUSTOMER REVIEWS
+       ========================================================================== -->
+  <section class="section-padding" id="reviews">
+    <div class="container">
+      <!-- Rating Summary Banner -->
+      <div class="reviews-summary-card">
+        <div>
+          <span class="eyebrow">VERIFIED REVIEWS</span>
+          <h2 class="section-title" style="margin-bottom: 0.25rem;">Loved by Shahjahanpur.</h2>
+          <p class="section-subtitle">Based on authentic feedback from local food lovers.</p>
+        </div>
+
+        <div style="text-align: center; margin-top: 1rem;">
+          <div class="rating-big-number">4.1 ★</div>
+          <div class="rating-stars">★★★★☆</div>
+          <p style="font-size: 0.85rem; color: var(--color-ivory-muted);">383+ Google & Zomato Reviews</p>
+        </div>
+      </div>
+
+      <!-- Review Cards -->
+      <div class="reviews-grid">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">
+            "The best Chinese food in Shahjahanpur without a doubt! Their Hakka noodles and steamed momos are always fresh, piping hot, and extremely flavorful."
+          </p>
+          <div>
+            <span class="review-author">Rahul Verma</span>
+            <span class="review-badge">Local Guide • Verified Dine-in</span>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">
+            "Tried their Burmese Khow Suey based on recommendations and was blown away. Rich coconut soup with amazing garlic crunch. Great experience!"
+          </p>
+          <div>
+            <span class="review-author">Ananya Sharma</span>
+            <span class="review-badge">Verified Takeaway Customer</span>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+          <div class="review-stars">★★★★☆</div>
+          <p class="review-text">
+            "Consistently great Chilli Chicken and Manchurian. Nice comfortable dining spot in Sadar Bazar for family weekend meals."
+          </p>
+          <div>
+            <span class="review-author">Mohd. Sahil</span>
+            <span class="review-badge">Verified Customer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       12. LOCATION, MAP & CONTACT
+       ========================================================================== -->
+  <section class="section-padding location-section" id="contact">
+    <div class="container">
+      <div style="text-align: center; max-width: 640px; margin: 0 auto;">
+        <span class="eyebrow">VISIT US</span>
+        <h2 class="section-title">Find Your Way to Hudson.</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Located right in the heart of Sadar Bazar, Shahjahanpur.</p>
+      </div>
+
+      <div class="location-grid">
+        <div>
+          <div class="info-list">
+            <!-- Location Item -->
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="info-content">
+                <h5>Location Address</h5>
+                <p>VWP6+V86, Sadar Bazar, Shahjahanpur, Uttar Pradesh 242001</p>
+              </div>
+            </div>
+
+            <!-- Phone Item -->
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div class="info-content">
+                <h5>Phone Number</h5>
+                <p><a href="tel:+919956566194" style="color: var(--color-gold); font-weight: 600;">+91 99565 66194</a></p>
+              </div>
+            </div>
+
+            <!-- Hours Item -->
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div class="info-content">
+                <h5>Opening Hours</h5>
+                <p>11:00 AM – 11:00 PM (Open 7 Days a Week)</p>
+              </div>
+            </div>
+
+            <!-- Services Item -->
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <div class="info-content">
+                <h5>Available Services</h5>
+                <p>Dine-in • Takeaway • Delivery • Drive-through</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://maps.google.com/?q=VWP6%2BV86+Sadar+Bazar+Shahjahanpur" target="_blank" class="btn btn-gold">
+              <span>Get Directions</span>
+            </a>
+            <a href="tel:+919956566194" class="btn btn-secondary">
+              <span>Call Restaurant</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Map Container -->
+        <div class="map-container">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3523.51888204627!2d79.9101!3d27.8831!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDUyJzk5LjIiTiA3OcKwNTQnMzYuNCJF!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Hudson Chopsticks Location Map"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       13. CONVERSION BANNER (ORDER ONLINE CTA)
+       ========================================================================== -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="conversion-cta-banner">
+        <span class="eyebrow" style="color: var(--color-gold);">CRAVING FLAVOUR?</span>
+        <h2 class="conversion-title font-serif">Your Table Is Waiting.</h2>
+        <p class="conversion-sub">Or maybe your takeaway box is.</p>
+
+        <div style="display: flex; justify-content: center; gap: 1.25rem; flex-wrap: wrap;">
+          <button class="btn btn-gold trigger-cart">ORDER ONLINE NOW</button>
+          <a href="tel:+919956566194" class="btn btn-secondary">CALL NOW (+91 99565 66194)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       14. ORDER BAG / CART DRAWER MODAL
+       ========================================================================== -->
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h4 class="font-serif" style="font-size: 1.25rem;">Your Order Bag</h4>
+      <span class="cart-close-btn" id="cartClose">&times;</span>
+    </div>
+
+    <div class="cart-body" id="cartItemsBody">
+      <!-- Cart items injected via script.js -->
+    </div>
+
+    <div class="cart-footer">
+      <div style="margin-bottom: 1rem;">
+        <label for="orderServiceType" style="font-size: 0.8rem; color: var(--color-ivory-dim); display: block; margin-bottom: 0.35rem;">Service Option:</label>
+        <select id="orderServiceType" style="width: 100%; padding: 0.6rem; background: var(--bg-dark-card); border: 1px solid var(--color-border); color: var(--color-ivory); border-radius: 4px; font-size: 0.85rem;">
+          <option value="Takeaway">Takeaway / Pickup</option>
+          <option value="Home Delivery">Home Delivery (Shahjahanpur)</option>
+          <option value="Dine-in Pre-order">Dine-in Pre-order</option>
+        </select>
+      </div>
+
+      <div class="cart-total-row">
+        <span>Total:</span>
+        <span id="cartTotalPrice" style="color: var(--color-gold);">₹0</span>
+      </div>
+
+      <button class="btn btn-primary" id="whatsappDispatchBtn" style="width: 100%;">
+        📱 Send Order via WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       15. FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <span class="brand-name">HUDSON CHOPSTICKS</span>
+          <p class="brand-hindi">हडसन चॉपस्टिक • Shahjahanpur</p>
+          <p class="footer-desc">
+            Chinese • Asian • Thai • Tibetan cuisine crafted with wok hei fire and authentic ingredients.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Digital Menu</a></li>
+            <li><a href="#experience">Our Story</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Customer Reviews</a></li>
+          </ul>
+        </div>
+
+        <!-- Hours -->
+        <div class="footer-col">
+          <h5>Opening Hours</h5>
+          <ul class="footer-links">
+            <li>Mon – Sun: 11:00 AM – 11:00 PM</li>
+            <li>Dine-in • Takeaway • Delivery</li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul class="footer-links">
+            <li>Phone: <a href="tel:+919956566194" style="color: var(--color-gold);">+91 99565 66194</a></li>
+            <li>Address: Sadar Bazar, Shahjahanpur, Uttar Pradesh 242001</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Hudson Chopsticks (हडसन चॉपस्टिक). All rights reserved.</p>
+        <p>Shahjahanpur, Uttar Pradesh 242001</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="./script.js"></script>
+</body>
+</html>
